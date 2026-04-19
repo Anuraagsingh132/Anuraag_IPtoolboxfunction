@@ -1,0 +1,5 @@
+No external dependencies.
+
+Files in this folder:
+- im2bw.sci contains the function implementation.
+- im2bw.sce loads im2bw.sci and runs the verification tests.

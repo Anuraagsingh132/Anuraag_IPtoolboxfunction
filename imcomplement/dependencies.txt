@@ -1,0 +1,5 @@
+No external dependencies.
+
+Files in this folder:
+- imcomplement.sci contains the function implementation.
+- imcomplement.sce loads imcomplement.sci and runs the verification tests.

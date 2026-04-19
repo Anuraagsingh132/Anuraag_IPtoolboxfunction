@@ -1,0 +1,5 @@
+No external dependencies.
+
+Files in this folder:
+- rgb2gray.sci contains the function implementation.
+- rgb2gray.sce loads rgb2gray.sci and runs the verification tests.
